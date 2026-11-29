@@ -1,20 +1,20 @@
 {
   "mvrv_zscore": {
-    "value": 0.2298,
-    "date": "2026-11-21",
-    "fetched_at": 1795883153.2291374,
+    "value": 0.2638,
+    "date": "2026-11-22",
+    "fetched_at": 1795969969.8962882,
     "consecutive_failures": 0
   },
   "nupl": {
-    "value": 0.1179,
-    "date": "2026-11-21",
-    "fetched_at": 1795883153.2291374,
+    "value": 0.1329,
+    "date": "2026-11-22",
+    "fetched_at": 1795969969.8962882,
     "consecutive_failures": 0
   },
   "sopr": {
-    "value": 0.9804,
-    "date": "2026-11-21",
-    "fetched_at": 1795883153.2291374,
+    "value": 0.9974,
+    "date": "2026-11-22",
+    "fetched_at": 1795969969.8962882,
     "consecutive_failures": 0
   },
   "supply_profit": {
@@ -24,9 +24,9 @@
     "consecutive_failures": 0
   },
   "reserve_risk": {
-    "value": 0.0004429787,
-    "date": "2026-11-27",
-    "fetched_at": 1795883153.2291374,
+    "value": 0.0004387329,
+    "date": "2026-11-28",
+    "fetched_at": 1795969969.8962882,
     "consecutive_failures": 0
   },
   "ssr": {
@@ -54,27 +54,27 @@
     "consecutive_failures": 17
   },
   "rhodl_ratio": {
-    "value": 958.8519933333,
-    "date": "2026-11-26",
-    "fetched_at": 1795801235.5256119,
+    "value": 924.24898,
+    "date": "2026-11-28",
+    "fetched_at": 1795969969.8962882,
     "consecutive_failures": 0
   },
   "nvts": {
-    "value": 65.53,
-    "date": "2026-11-20",
-    "fetched_at": 1795801235.5256119,
+    "value": 67.95,
+    "date": "2026-11-22",
+    "fetched_at": 1795969969.8962882,
     "consecutive_failures": 0
   },
   "thermocap_mult": {
-    "value": 12.6445,
-    "date": "2026-11-26",
-    "fetched_at": 1795801235.5256119,
+    "value": 12.389,
+    "date": "2026-11-28",
+    "fetched_at": 1795969969.8962882,
     "consecutive_failures": 0
   },
   "sth_sopr": {
-    "value": 0.9805,
-    "date": "2026-11-20",
-    "fetched_at": 1795801235.5256119,
+    "value": 0.9983,
+    "date": "2026-11-22",
+    "fetched_at": 1795969969.8962882,
     "consecutive_failures": 0
   },
   "exchange_netflow": {
