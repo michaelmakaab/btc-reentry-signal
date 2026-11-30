@@ -1,9 +1,9 @@
 {
   "meta": {
     "start_date": "2017-01-01",
-    "end_date": "2026-11-27",
-    "total_days": 3618,
-    "computed_at": "2026-11-29T16:33:14.935901+00:00"
+    "end_date": "2026-11-29",
+    "total_days": 3620,
+    "computed_at": "2026-11-30T20:33:17.119090+00:00"
   },
   "daily": [
     {
@@ -120402,7 +120402,7 @@
       "return_30d": -3.8,
       "return_90d": -25.5,
       "return_180d": -17.0,
-      "return_365d": null
+      "return_365d": -34.4
     },
     {
       "score": 27.4,
@@ -120439,7 +120439,7 @@
       "return_30d": -3.4,
       "return_90d": -25.8,
       "return_180d": -18.2,
-      "return_365d": null
+      "return_365d": -34.8
     },
     {
       "score": 24.9,
@@ -127246,7 +127246,7 @@
       "price": 73570.59,
       "return_30d": -20.4,
       "return_90d": 6.3,
-      "return_180d": null,
+      "return_180d": -18.6,
       "return_365d": null
     },
     {
@@ -127283,7 +127283,7 @@
       "price": 71325.64,
       "return_30d": -15.9,
       "return_90d": 8.9,
-      "return_180d": null,
+      "return_180d": -16.8,
       "return_365d": null
     },
     {
@@ -130575,7 +130575,7 @@
       "date": "2026-08-30",
       "price": 78232.0,
       "return_30d": 6.7,
-      "return_90d": null,
+      "return_90d": -23.5,
       "return_180d": null,
       "return_365d": null
     },
@@ -130612,7 +130612,7 @@
       "date": "2026-08-31",
       "price": 77690.03,
       "return_30d": 7.6,
-      "return_90d": null,
+      "return_90d": -23.6,
       "return_180d": null,
       "return_365d": null
     },
@@ -132794,7 +132794,7 @@
       "indicators_available": 16,
       "date": "2026-10-29",
       "price": 81275.48,
-      "return_30d": null,
+      "return_30d": -26.3,
       "return_90d": null,
       "return_180d": null,
       "return_365d": null
@@ -132831,7 +132831,7 @@
       "indicators_available": 19,
       "date": "2026-10-30",
       "price": 77782.24,
-      "return_30d": null,
+      "return_30d": -23.7,
       "return_90d": null,
       "return_180d": null,
       "return_365d": null
@@ -133688,12 +133688,12 @@
       "return_365d": null
     },
     {
-      "score": 63.0,
+      "score": 57.1,
       "zone": "ACCUMULATE",
       "domains": {
         "onChain": {
-          "score": 8.5,
-          "count": 3
+          "score": 6.5,
+          "count": 6
         },
         "miner": {
           "score": 3.6,
@@ -133704,8 +133704,8 @@
           "count": 5
         },
         "sentiment": {
-          "score": 7.0,
-          "count": 2
+          "score": 7.1,
+          "count": 4
         },
         "exchange": {
           "score": 0.0,
@@ -133716,7 +133716,7 @@
           "count": 1
         }
       },
-      "indicators_available": 14,
+      "indicators_available": 19,
       "date": "2026-11-23",
       "price": 61081.74,
       "return_30d": null,
@@ -133836,6 +133836,80 @@
       "return_365d": null
     },
     {
+      "score": 73.7,
+      "zone": "ACCUMULATE",
+      "domains": {
+        "onChain": {
+          "score": 9.1,
+          "count": 3
+        },
+        "miner": {
+          "score": 5.3,
+          "count": 2
+        },
+        "technical": {
+          "score": 5.8,
+          "count": 5
+        },
+        "sentiment": {
+          "score": 5.9,
+          "count": 3
+        },
+        "exchange": {
+          "score": 8.0,
+          "count": 1
+        },
+        "cycle": {
+          "score": 10.0,
+          "count": 1
+        }
+      },
+      "indicators_available": 15,
+      "date": "2026-11-27",
+      "price": 60500.92,
+      "return_30d": null,
+      "return_90d": null,
+      "return_180d": null,
+      "return_365d": null
+    },
+    {
+      "score": 57.0,
+      "zone": "ACCUMULATE",
+      "domains": {
+        "onChain": {
+          "score": 6.7,
+          "count": 2
+        },
+        "miner": {
+          "score": 5.3,
+          "count": 2
+        },
+        "technical": {
+          "score": 5.8,
+          "count": 5
+        },
+        "sentiment": {
+          "score": 6.3,
+          "count": 3
+        },
+        "exchange": {
+          "score": 0.0,
+          "count": 1
+        },
+        "cycle": {
+          "score": 7.9,
+          "count": 2
+        }
+      },
+      "indicators_available": 15,
+      "date": "2026-11-28",
+      "price": 59865.16,
+      "return_30d": null,
+      "return_90d": null,
+      "return_180d": null,
+      "return_365d": null
+    },
+    {
       "score": 77.4,
       "zone": "STRONG_BUY",
       "domains": {
@@ -133865,8 +133939,8 @@
         }
       },
       "indicators_available": 13,
-      "date": "2026-11-27",
-      "price": 60500.92,
+      "date": "2026-11-29",
+      "price": 59321.68,
       "return_30d": null,
       "return_90d": null,
       "return_180d": null,
@@ -133913,25 +133987,25 @@
       }
     },
     {
-      "entry_date": "2026-11-27",
-      "entry_price": 60500.92,
+      "entry_date": "2026-11-29",
+      "entry_price": 59321.68,
       "entry_score": 77.4,
       "peak_score": 77.4,
-      "peak_score_date": "2026-11-27",
-      "peak_score_price": 60500.92,
-      "last_date": "2026-11-27",
+      "peak_score_date": "2026-11-29",
+      "peak_score_price": 59321.68,
+      "last_date": "2026-11-29",
       "signal_days": 1,
       "duration_days": 0,
       "trajectory": {},
       "peak_1y": {
         "price": 0,
-        "date": "2026-11-27",
+        "date": "2026-11-29",
         "return_pct": 0,
         "days": 0
       },
       "peak_all": {
         "price": 0,
-        "date": "2026-11-27",
+        "date": "2026-11-29",
         "return_pct": 0,
         "days": 0
       }
@@ -134103,7 +134177,7 @@
       "max_365d": 120.0
     },
     "ACCUMULATE": {
-      "days": 478,
+      "days": 480,
       "avg_30d": 6.4,
       "median_30d": 4.2,
       "win_rate_30d": 64.6,
@@ -134127,24 +134201,24 @@
     },
     "WATCHING": {
       "days": 1323,
-      "avg_30d": 3.0,
-      "median_30d": 1.7,
+      "avg_30d": 2.9,
+      "median_30d": 1.6,
       "win_rate_30d": 54.4,
       "min_30d": -48.4,
       "max_30d": 66.1,
-      "avg_90d": 11.0,
-      "median_90d": 2.6,
-      "win_rate_90d": 53.3,
+      "avg_90d": 10.9,
+      "median_90d": 2.5,
+      "win_rate_90d": 53.2,
       "min_90d": -54.0,
       "max_90d": 245.7,
-      "avg_180d": 41.7,
-      "median_180d": 15.4,
-      "win_rate_180d": 58.1,
+      "avg_180d": 41.6,
+      "median_180d": 15.3,
+      "win_rate_180d": 58.0,
       "min_180d": -56.7,
       "max_180d": 473.9,
-      "avg_365d": 153.1,
-      "median_365d": 102.7,
-      "win_rate_365d": 83.9,
+      "avg_365d": 152.8,
+      "median_365d": 102.5,
+      "win_rate_365d": 83.8,
       "min_365d": -58.3,
       "max_365d": 1823.4
     },
