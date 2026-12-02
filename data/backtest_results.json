@@ -1,9 +1,9 @@
 {
   "meta": {
     "start_date": "2017-01-01",
-    "end_date": "2026-11-29",
-    "total_days": 3620,
-    "computed_at": "2026-11-30T20:33:17.119090+00:00"
+    "end_date": "2026-12-02",
+    "total_days": 3623,
+    "computed_at": "2026-12-02T05:03:52.458173+00:00"
   },
   "daily": [
     {
@@ -120476,7 +120476,7 @@
       "return_30d": -4.1,
       "return_90d": -27.5,
       "return_180d": -19.0,
-      "return_365d": null
+      "return_365d": -34.0
     },
     {
       "score": 30.9,
@@ -120513,7 +120513,7 @@
       "return_30d": -2.2,
       "return_90d": -25.9,
       "return_180d": -18.8,
-      "return_365d": null
+      "return_365d": -34.1
     },
     {
       "score": 28.7,
@@ -120550,7 +120550,7 @@
       "return_30d": 1.4,
       "return_90d": -23.8,
       "return_180d": -14.6,
-      "return_365d": null
+      "return_365d": -30.9
     },
     {
       "score": 21.1,
@@ -127320,7 +127320,7 @@
       "price": 66676.55,
       "return_30d": -7.8,
       "return_90d": 17.8,
-      "return_180d": null,
+      "return_180d": -10.0,
       "return_365d": null
     },
     {
@@ -127357,7 +127357,7 @@
       "price": 64012.8,
       "return_30d": -2.3,
       "return_90d": 20.9,
-      "return_180d": null,
+      "return_180d": -7.0,
       "return_365d": null
     },
     {
@@ -127394,7 +127394,7 @@
       "price": 63812.6,
       "return_30d": -1.1,
       "return_90d": 21.1,
-      "return_180d": null,
+      "return_180d": -6.6,
       "return_365d": null
     },
     {
@@ -130649,7 +130649,7 @@
       "date": "2026-09-01",
       "price": 78549.65,
       "return_30d": 6.4,
-      "return_90d": null,
+      "return_90d": -23.6,
       "return_180d": null,
       "return_365d": null
     },
@@ -130686,7 +130686,7 @@
       "date": "2026-09-02",
       "price": 77410.57,
       "return_30d": 9.6,
-      "return_90d": null,
+      "return_90d": -23.1,
       "return_180d": null,
       "return_365d": null
     },
@@ -130723,7 +130723,7 @@
       "date": "2026-09-03",
       "price": 77304.32,
       "return_30d": 9.3,
-      "return_90d": null,
+      "return_90d": -22.9,
       "return_180d": null,
       "return_365d": null
     },
@@ -132868,7 +132868,7 @@
       "indicators_available": 20,
       "date": "2026-10-31",
       "price": 77195.55,
-      "return_30d": null,
+      "return_30d": -22.3,
       "return_90d": null,
       "return_180d": null,
       "return_365d": null
@@ -132905,7 +132905,7 @@
       "indicators_available": 19,
       "date": "2026-11-01",
       "price": 77437.09,
-      "return_30d": null,
+      "return_30d": -23.1,
       "return_90d": null,
       "return_180d": null,
       "return_365d": null
@@ -132942,7 +132942,7 @@
       "indicators_available": 19,
       "date": "2026-11-02",
       "price": 78242.98,
-      "return_30d": null,
+      "return_30d": -23.8,
       "return_90d": null,
       "return_180d": null,
       "return_365d": null
@@ -133762,12 +133762,12 @@
       "return_365d": null
     },
     {
-      "score": 63.0,
+      "score": 60.9,
       "zone": "ACCUMULATE",
       "domains": {
         "onChain": {
-          "score": 8.5,
-          "count": 3
+          "score": 7.0,
+          "count": 5
         },
         "miner": {
           "score": 5.3,
@@ -133778,19 +133778,19 @@
           "count": 5
         },
         "sentiment": {
-          "score": 5.3,
-          "count": 3
+          "score": 5.5,
+          "count": 4
         },
         "exchange": {
-          "score": 0.0,
-          "count": 1
+          "score": 2.1,
+          "count": 2
         },
         "cycle": {
           "score": 10.0,
           "count": 1
         }
       },
-      "indicators_available": 15,
+      "indicators_available": 19,
       "date": "2026-11-25",
       "price": 59742.21,
       "return_30d": null,
@@ -133910,16 +133910,16 @@
       "return_365d": null
     },
     {
-      "score": 77.4,
-      "zone": "STRONG_BUY",
+      "score": 74.9,
+      "zone": "ACCUMULATE",
       "domains": {
         "onChain": {
           "score": 9.1,
           "count": 3
         },
         "miner": {
-          "score": 0,
-          "count": 0
+          "score": 6.1,
+          "count": 2
         },
         "technical": {
           "score": 5.8,
@@ -133938,9 +133938,120 @@
           "count": 1
         }
       },
-      "indicators_available": 13,
+      "indicators_available": 15,
       "date": "2026-11-29",
       "price": 59321.68,
+      "return_30d": null,
+      "return_90d": null,
+      "return_180d": null,
+      "return_365d": null
+    },
+    {
+      "score": 55.5,
+      "zone": "ACCUMULATE",
+      "domains": {
+        "onChain": {
+          "score": 0,
+          "count": 0
+        },
+        "miner": {
+          "score": 6.1,
+          "count": 2
+        },
+        "technical": {
+          "score": 5.8,
+          "count": 5
+        },
+        "sentiment": {
+          "score": 5.4,
+          "count": 3
+        },
+        "exchange": {
+          "score": 0.0,
+          "count": 1
+        },
+        "cycle": {
+          "score": 10.0,
+          "count": 1
+        }
+      },
+      "indicators_available": 12,
+      "date": "2026-11-30",
+      "price": 59978.02,
+      "return_30d": null,
+      "return_90d": null,
+      "return_180d": null,
+      "return_365d": null
+    },
+    {
+      "score": 56.4,
+      "zone": "ACCUMULATE",
+      "domains": {
+        "onChain": {
+          "score": 6.7,
+          "count": 2
+        },
+        "miner": {
+          "score": 5.3,
+          "count": 2
+        },
+        "technical": {
+          "score": 5.8,
+          "count": 5
+        },
+        "sentiment": {
+          "score": 5.9,
+          "count": 3
+        },
+        "exchange": {
+          "score": 0.0,
+          "count": 1
+        },
+        "cycle": {
+          "score": 7.9,
+          "count": 2
+        }
+      },
+      "indicators_available": 15,
+      "date": "2026-12-01",
+      "price": 59527.99,
+      "return_30d": null,
+      "return_90d": null,
+      "return_180d": null,
+      "return_365d": null
+    },
+    {
+      "score": 67.7,
+      "zone": "ACCUMULATE",
+      "domains": {
+        "onChain": {
+          "score": 0,
+          "count": 0
+        },
+        "miner": {
+          "score": 0,
+          "count": 0
+        },
+        "technical": {
+          "score": 5.8,
+          "count": 5
+        },
+        "sentiment": {
+          "score": 5.9,
+          "count": 3
+        },
+        "exchange": {
+          "score": 0,
+          "count": 0
+        },
+        "cycle": {
+          "score": 10.0,
+          "count": 1
+        }
+      },
+      "indicators_available": 9,
+      "date": "2026-12-02",
+      "price": 59616.63,
       "return_30d": null,
       "return_90d": null,
       "return_180d": null,
@@ -133984,30 +134095,6 @@
         "date": "2025-10-07",
         "return_pct": 3671.8,
         "days": 2489
-      }
-    },
-    {
-      "entry_date": "2026-11-29",
-      "entry_price": 59321.68,
-      "entry_score": 77.4,
-      "peak_score": 77.4,
-      "peak_score_date": "2026-11-29",
-      "peak_score_price": 59321.68,
-      "last_date": "2026-11-29",
-      "signal_days": 1,
-      "duration_days": 0,
-      "trajectory": {},
-      "peak_1y": {
-        "price": 0,
-        "date": "2026-11-29",
-        "return_pct": 0,
-        "days": 0
-      },
-      "peak_all": {
-        "price": 0,
-        "date": "2026-11-29",
-        "return_pct": 0,
-        "days": 0
       }
     }
   ],
@@ -134154,7 +134241,7 @@
   ],
   "zone_stats": {
     "STRONG_BUY": {
-      "days": 3,
+      "days": 2,
       "avg_30d": 11.9,
       "median_30d": 13.9,
       "win_rate_30d": 100.0,
@@ -134177,7 +134264,7 @@
       "max_365d": 120.0
     },
     "ACCUMULATE": {
-      "days": 480,
+      "days": 484,
       "avg_30d": 6.4,
       "median_30d": 4.2,
       "win_rate_30d": 64.6,
@@ -134188,9 +134275,9 @@
       "win_rate_90d": 67.4,
       "min_90d": -36.1,
       "max_90d": 200.8,
-      "avg_180d": 73.6,
-      "median_180d": 58.7,
-      "win_rate_180d": 84.2,
+      "avg_180d": 73.2,
+      "median_180d": 58.2,
+      "win_rate_180d": 83.8,
       "min_180d": -39.2,
       "max_180d": 246.1,
       "avg_365d": 147.7,
@@ -134203,22 +134290,22 @@
       "days": 1323,
       "avg_30d": 2.9,
       "median_30d": 1.6,
-      "win_rate_30d": 54.4,
+      "win_rate_30d": 54.2,
       "min_30d": -48.4,
       "max_30d": 66.1,
       "avg_90d": 10.9,
-      "median_90d": 2.5,
-      "win_rate_90d": 53.2,
+      "median_90d": 2.4,
+      "win_rate_90d": 53.1,
       "min_90d": -54.0,
       "max_90d": 245.7,
-      "avg_180d": 41.6,
-      "median_180d": 15.3,
+      "avg_180d": 41.5,
+      "median_180d": 15.2,
       "win_rate_180d": 58.0,
       "min_180d": -56.7,
       "max_180d": 473.9,
-      "avg_365d": 152.8,
-      "median_365d": 102.5,
-      "win_rate_365d": 83.8,
+      "avg_365d": 152.4,
+      "median_365d": 101.6,
+      "win_rate_365d": 83.6,
       "min_365d": -58.3,
       "max_365d": 1823.4
     },
@@ -134239,7 +134326,7 @@
       "win_rate_180d": 56.1,
       "min_180d": -66.2,
       "max_180d": 641.5,
-      "avg_365d": 70.7,
+      "avg_365d": 70.6,
       "median_365d": -4.9,
       "win_rate_365d": 48.0,
       "min_365d": -83.2,
