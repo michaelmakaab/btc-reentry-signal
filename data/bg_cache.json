@@ -1,20 +1,20 @@
 {
   "mvrv_zscore": {
-    "value": 0.2434,
-    "date": "2026-11-26",
-    "fetched_at": 1796290203.9356904,
+    "value": 0.2249,
+    "date": "2026-11-27",
+    "fetched_at": 1796401682.3821814,
     "consecutive_failures": 0
   },
   "nupl": {
-    "value": 0.1245,
-    "date": "2026-11-26",
-    "fetched_at": 1796290203.9356904,
+    "value": 0.1161,
+    "date": "2026-11-27",
+    "fetched_at": 1796401682.3821814,
     "consecutive_failures": 0
   },
   "sopr": {
-    "value": 0.9989,
-    "date": "2026-11-26",
-    "fetched_at": 1796290203.9356904,
+    "value": 0.9854,
+    "date": "2026-11-27",
+    "fetched_at": 1796401682.3821814,
     "consecutive_failures": 0
   },
   "supply_profit": {
@@ -24,9 +24,9 @@
     "consecutive_failures": 0
   },
   "reserve_risk": {
-    "value": 0.0004351425,
-    "date": "2026-12-02",
-    "fetched_at": 1796290203.9356904,
+    "value": 0.0003919107,
+    "date": "2026-12-03",
+    "fetched_at": 1796401682.3821814,
     "consecutive_failures": 0
   },
   "ssr": {
@@ -54,27 +54,27 @@
     "consecutive_failures": 17
   },
   "rhodl_ratio": {
-    "value": 882.82962,
-    "date": "2026-12-01",
-    "fetched_at": 1796187805.4179108,
+    "value": 854.70259,
+    "date": "2026-12-03",
+    "fetched_at": 1796401682.3821814,
     "consecutive_failures": 0
   },
   "nvts": {
-    "value": 67.45,
-    "date": "2026-11-25",
-    "fetched_at": 1796187805.4179108,
+    "value": 67.37,
+    "date": "2026-11-27",
+    "fetched_at": 1796401682.3821814,
     "consecutive_failures": 0
   },
   "thermocap_mult": {
-    "value": 12.4591,
-    "date": "2026-12-01",
-    "fetched_at": 1796187805.4179108,
+    "value": 11.0734,
+    "date": "2026-12-03",
+    "fetched_at": 1796401682.3821814,
     "consecutive_failures": 0
   },
   "sth_sopr": {
-    "value": 0.9885,
-    "date": "2026-11-25",
-    "fetched_at": 1796187805.4179108,
+    "value": 0.9916,
+    "date": "2026-11-27",
+    "fetched_at": 1796401682.3821814,
     "consecutive_failures": 0
   },
   "exchange_netflow": {

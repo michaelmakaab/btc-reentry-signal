@@ -1,6 +1,6 @@
 {
   "mvrvZScore": {
-    "value": 0.2434,
+    "value": 0.2249,
     "live": true,
     "thresholds": {
       "deepBottom": -1.0,
@@ -11,7 +11,7 @@
     "desc": "Below 0 = undervalued. Below -1 = deep bottom zone"
   },
   "nupl": {
-    "value": 0.1245,
+    "value": 0.1161,
     "zone": "Hope / Fear",
     "live": true,
     "thresholds": {
@@ -24,8 +24,8 @@
   },
   "realizedPrice": {
     "value": 52993.0,
-    "ratio": 1.0407,
-    "percentAbove": 4.1,
+    "ratio": 0.9628,
+    "percentAbove": -3.7,
     "live": true,
     "desc": "Price below realized price = market at aggregate loss = bottom zone"
   },
@@ -41,7 +41,7 @@
     "desc": "Below 50% = more supply at loss than profit = cycle bottom signal"
   },
   "reserveRisk": {
-    "value": 0.0004351425,
+    "value": 0.0003919107,
     "live": true,
     "thresholds": {
       "greenZone": 0.002,
@@ -61,12 +61,12 @@
     "desc": "Low SSR = stablecoins have high buying power vs BTC = dry powder"
   },
   "rhodlRatio": {
-    "value": 882.82962,
+    "value": 854.70259,
     "live": true,
     "desc": "Low = long-term holders dominate = bottom zone. Avoids false positives"
   },
   "thermocapMultiple": {
-    "value": 12.4591,
+    "value": 11.0734,
     "live": true,
     "thresholds": {
       "bottom": 4,
@@ -77,13 +77,13 @@
   },
   "hashRibbon": {
     "signal": "CAPITULATION",
-    "ma30d": 988956436.0,
-    "ma60d": 1014128080.0,
+    "ma30d": 986994485.0,
+    "ma60d": 1014632323.0,
     "live": true,
     "desc": "Buy signal = 30d hash MA crosses above 60d after capitulation"
   },
   "puellMultiple": {
-    "value": 0.8803,
+    "value": 0.7438,
     "live": true,
     "thresholds": {
       "deepGreen": 0.3,
@@ -94,8 +94,8 @@
     "desc": "Below 0.5 = miner capitulation = accumulation zone"
   },
   "mayerMultiple": {
-    "value": 0.7734,
-    "sma200d": 71306.0,
+    "value": 0.7168,
+    "sma200d": 71184.0,
     "live": true,
     "thresholds": {
       "deepBottom": 0.6,
@@ -106,47 +106,47 @@
     "desc": "Price / 200-day MA. Below 0.8 = oversold"
   },
   "wma200": {
-    "value": 68219.0,
-    "ratio": 0.8084,
-    "percentAbove": -19.2,
+    "value": 68347.0,
+    "ratio": 0.7465,
+    "percentAbove": -25.3,
     "live": true,
     "desc": "Historic cycle floor. Price at or below = major buy zone"
   },
   "piCycleBottom": {
     "signal": "ABOVE",
-    "ema150": 72851.0,
-    "threshold": 39000.0,
+    "ema150": 72587.0,
+    "threshold": 38939.0,
     "live": true,
     "desc": "150d EMA below 471d SMA x 0.475 = cycle bottom"
   },
   "cycleTiming": {
-    "daysSinceATH": 422,
+    "daysSinceATH": 423,
     "avgDaysToBottom": 383,
     "cycleProgress": 1.0,
     "estimatedBottom": "2026-10-25",
-    "drawdownPct": -55.8,
+    "drawdownPct": -59.1,
     "athPrice": 124776.68,
     "live": true,
-    "desc": "Day 422 of ~383. Est. bottom: Oct 2026"
+    "desc": "Day 423 of ~383. Est. bottom: Oct 2026"
   },
   "rainbowChart": {
     "currentBand": "BUY!",
     "bands": {
-      "Fire Sale": 25166,
-      "BUY!": 40894,
-      "Accumulate": 64487,
-      "Still Cheap": 98303,
-      "HODL!": 145488,
-      "Is this a bubble?": 216266,
-      "FOMO intensifies": 314569,
-      "Sell. Seriously.": 456125,
-      "Max Bubble": 668459
+      "Fire Sale": 25194,
+      "BUY!": 40941,
+      "Accumulate": 64561,
+      "Still Cheap": 98416,
+      "HODL!": 145655,
+      "Is this a bubble?": 216515,
+      "FOMO intensifies": 314931,
+      "Sell. Seriously.": 456649,
+      "Max Bubble": 669227
     },
     "live": true,
     "desc": "Logarithmic regression bands. Lower = deeper value"
   },
   "sopr": {
-    "value": 0.9989,
+    "value": 0.9854,
     "live": true,
     "desc": "Below 1.0 = sellers at a loss = capitulation"
   },
@@ -156,51 +156,51 @@
     "desc": "Long-term holders selling at loss = extreme capitulation"
   },
   "fearGreed": {
-    "current": 13,
+    "current": 6,
     "label": "Extreme Fear",
-    "avg30d": 18.0,
-    "extremeFearDays": 21,
+    "avg30d": 17.0,
+    "extremeFearDays": 22,
     "live": true,
     "desc": "Sustained extreme fear (< 25) = contrarian buy"
   },
   "fundingRates": {
-    "current": 5e-06,
-    "avg10d": 5e-06,
+    "current": 8.2e-05,
+    "avg10d": 8.2e-05,
     "negativePeriods": 0,
     "live": true,
     "desc": "Negative = shorts paying longs = bearish positioning"
   },
   "nvtSignal": {
-    "value": 67.45,
+    "value": 67.37,
     "live": true,
     "desc": "Network Value to Transactions. Low = undervalued network"
   },
   "exchangeReserves": {
-    "value": 2732605.0,
+    "value": 2753085.0,
     "live": true,
     "source": "Coin Metrics",
     "desc": "Coins on exchanges. Declining = accumulation (bullish)"
   },
   "exchangeNetflow": {
-    "value": 4928.86,
+    "value": 20266.7,
     "live": true,
     "source": "Coin Metrics",
     "desc": "Negative = outflows = coins leaving exchanges = accumulation"
   },
   "openInterest": {
-    "value": 38681.0,
+    "value": 36973.0,
     "changePct30d": null,
     "live": true,
     "source": "Binance",
     "desc": "Total derivatives positions. Large decline = leverage reset = healthier market"
   },
   "_halving": {
-    "blockHeight": 978603,
+    "blockHeight": 978764,
     "nextBlock": 1050000,
-    "blocksLeft": 71397,
-    "estDays": 496,
+    "blocksLeft": 71236,
+    "estDays": 495,
     "estDate": "2028-04-12",
-    "progress": 0.66,
+    "progress": 0.6608,
     "reward": 3.125,
     "nextReward": 1.5625
   },
@@ -771,12 +771,12 @@
         -52.3
       ],
       [
-        422,
-        -52.8
+        423,
+        -57.6
       ]
     ],
     "athDate": "2025-10-07",
-    "daysSinceATH": 422,
+    "daysSinceATH": 423,
     "cycles": {
       "2013": {
         "label": "2013-15",
@@ -1053,20 +1053,16 @@
     }
   },
   "_meta": {
-    "computedAt": "2026-12-03T09:30:26.212380+00:00",
-    "currentPrice": 55147.0,
-    "currentDate": "2026-12-03",
+    "computedAt": "2026-12-04T16:28:27.471431+00:00",
+    "currentPrice": 51022.0,
+    "currentDate": "2026-12-04",
     "priceSource": "CoinGecko",
     "priceSources": {
-      "CoinGecko": 55147.0,
-      "OKX": 55382.0
+      "CoinGecko": 51022.0,
+      "OKX": 51110.9
     }
   },
   "_priceHistory": [
-    {
-      "d": "2026-06-07",
-      "p": 60861
-    },
     {
       "d": "2026-06-08",
       "p": 63275
@@ -1782,16 +1778,20 @@
     {
       "d": "2026-12-03",
       "p": 58889
+    },
+    {
+      "d": "2026-12-04",
+      "p": 52926
     }
   ],
   "_composite": {
-    "score": 61.6,
+    "score": 63.4,
     "zone": "ACCUMULATE",
     "zoneLabel": "HIGH STRESS",
     "zoneColor": "#EAB308",
     "domains": {
       "onChain": {
-        "score": 6.7,
+        "score": 7.2,
         "weight": 0.3,
         "items": [
           {
@@ -1806,7 +1806,7 @@
           },
           {
             "name": "Realized Price",
-            "score": 6,
+            "score": 8,
             "weight": 2
           },
           {
@@ -1826,13 +1826,13 @@
           },
           {
             "name": "Thermocap",
-            "score": 0,
+            "score": 3,
             "weight": 1
           }
         ],
         "label": "On-Chain Valuation",
         "effectiveWeight": 0.3,
-        "contribution": 20.1
+        "contribution": 21.6
       },
       "miner": {
         "score": 5.3,
@@ -1888,7 +1888,7 @@
         "contribution": 13.0
       },
       "sentiment": {
-        "score": 6.6,
+        "score": 6.8,
         "weight": 0.15,
         "items": [
           {
@@ -1903,7 +1903,7 @@
           },
           {
             "name": "Fear & Greed",
-            "score": 9,
+            "score": 10,
             "weight": 1.5
           },
           {
@@ -1919,7 +1919,7 @@
         ],
         "label": "Sentiment & Positioning",
         "effectiveWeight": 0.15,
-        "contribution": 9.9
+        "contribution": 10.2
       },
       "exchange": {
         "score": 2.8,
