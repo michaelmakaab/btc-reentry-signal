@@ -1,9 +1,9 @@
 {
   "meta": {
     "start_date": "2017-01-01",
-    "end_date": "2026-12-04",
-    "total_days": 3625,
-    "computed_at": "2026-12-04T16:28:29.482656+00:00"
+    "end_date": "2026-12-05",
+    "total_days": 3626,
+    "computed_at": "2026-12-05T16:38:30.781181+00:00"
   },
   "daily": [
     {
@@ -120661,7 +120661,7 @@
       "return_30d": -1.7,
       "return_90d": -21.0,
       "return_180d": -27.6,
-      "return_365d": null
+      "return_365d": -51.0
     },
     {
       "score": 27.5,
@@ -127505,7 +127505,7 @@
       "price": 63274.63,
       "return_30d": 0.0,
       "return_90d": 26.2,
-      "return_180d": null,
+      "return_180d": -28.6,
       "return_365d": null
     },
     {
@@ -130834,7 +130834,7 @@
       "date": "2026-09-06",
       "price": 79832.88,
       "return_30d": 7.4,
-      "return_90d": null,
+      "return_90d": -43.4,
       "return_180d": null,
       "return_365d": null
     },
@@ -133053,7 +133053,7 @@
       "indicators_available": 19,
       "date": "2026-11-05",
       "price": 80413.0,
-      "return_30d": null,
+      "return_30d": -43.8,
       "return_90d": null,
       "return_180d": null,
       "return_365d": null
@@ -133873,12 +133873,12 @@
       "return_365d": null
     },
     {
-      "score": 57.0,
+      "score": 50.8,
       "zone": "ACCUMULATE",
       "domains": {
         "onChain": {
-          "score": 6.7,
-          "count": 2
+          "score": 5.3,
+          "count": 5
         },
         "miner": {
           "score": 5.3,
@@ -133889,8 +133889,8 @@
           "count": 5
         },
         "sentiment": {
-          "score": 6.3,
-          "count": 3
+          "score": 5.0,
+          "count": 5
         },
         "exchange": {
           "score": 0.0,
@@ -133901,7 +133901,7 @@
           "count": 2
         }
       },
-      "indicators_available": 15,
+      "indicators_available": 20,
       "date": "2026-11-28",
       "price": 59865.16,
       "return_30d": null,
@@ -134095,7 +134095,44 @@
       "return_365d": null
     },
     {
-      "score": 81.8,
+      "score": 74.5,
+      "zone": "ACCUMULATE",
+      "domains": {
+        "onChain": {
+          "score": 9.5,
+          "count": 3
+        },
+        "miner": {
+          "score": 6.1,
+          "count": 2
+        },
+        "technical": {
+          "score": 6.5,
+          "count": 5
+        },
+        "sentiment": {
+          "score": 9.2,
+          "count": 2
+        },
+        "exchange": {
+          "score": 0.0,
+          "count": 1
+        },
+        "cycle": {
+          "score": 10.0,
+          "count": 1
+        }
+      },
+      "indicators_available": 14,
+      "date": "2026-12-04",
+      "price": 52926.48,
+      "return_30d": null,
+      "return_90d": null,
+      "return_180d": null,
+      "return_365d": null
+    },
+    {
+      "score": 75.0,
       "zone": "STRONG_BUY",
       "domains": {
         "onChain": {
@@ -134107,12 +134144,12 @@
           "count": 0
         },
         "technical": {
-          "score": 6.5,
+          "score": 6.7,
           "count": 5
         },
         "sentiment": {
-          "score": 9.2,
-          "count": 2
+          "score": 6.9,
+          "count": 3
         },
         "exchange": {
           "score": 0,
@@ -134123,9 +134160,9 @@
           "count": 1
         }
       },
-      "indicators_available": 8,
-      "date": "2026-12-04",
-      "price": 52926.48,
+      "indicators_available": 9,
+      "date": "2026-12-05",
+      "price": 45185.08,
       "return_30d": null,
       "return_90d": null,
       "return_180d": null,
@@ -134172,25 +134209,25 @@
       }
     },
     {
-      "entry_date": "2026-12-04",
-      "entry_price": 52926.48,
-      "entry_score": 81.8,
-      "peak_score": 81.8,
-      "peak_score_date": "2026-12-04",
-      "peak_score_price": 52926.48,
-      "last_date": "2026-12-04",
+      "entry_date": "2026-12-05",
+      "entry_price": 45185.08,
+      "entry_score": 75.0,
+      "peak_score": 75.0,
+      "peak_score_date": "2026-12-05",
+      "peak_score_price": 45185.08,
+      "last_date": "2026-12-05",
       "signal_days": 1,
       "duration_days": 0,
       "trajectory": {},
       "peak_1y": {
         "price": 0,
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "return_pct": 0,
         "days": 0
       },
       "peak_all": {
         "price": 0,
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "return_pct": 0,
         "days": 0
       }
@@ -134362,7 +134399,7 @@
       "max_365d": 120.0
     },
     "ACCUMULATE": {
-      "days": 485,
+      "days": 486,
       "avg_30d": 6.4,
       "median_30d": 4.2,
       "win_rate_30d": 64.6,
@@ -134373,9 +134410,9 @@
       "win_rate_90d": 67.4,
       "min_90d": -36.1,
       "max_90d": 200.8,
-      "avg_180d": 72.8,
-      "median_180d": 58.1,
-      "win_rate_180d": 83.4,
+      "avg_180d": 72.6,
+      "median_180d": 57.5,
+      "win_rate_180d": 83.2,
       "min_180d": -39.2,
       "max_180d": 246.1,
       "avg_365d": 147.7,
@@ -134388,10 +134425,10 @@
       "days": 1323,
       "avg_30d": 2.8,
       "median_30d": 1.6,
-      "win_rate_30d": 54.2,
+      "win_rate_30d": 54.1,
       "min_30d": -48.4,
       "max_30d": 66.1,
-      "avg_90d": 10.8,
+      "avg_90d": 10.7,
       "median_90d": 2.3,
       "win_rate_90d": 53.0,
       "min_90d": -54.0,
@@ -134401,9 +134438,9 @@
       "win_rate_180d": 58.0,
       "min_180d": -56.7,
       "max_180d": 473.9,
-      "avg_365d": 152.2,
-      "median_365d": 101.6,
-      "win_rate_365d": 83.5,
+      "avg_365d": 152.0,
+      "median_365d": 101.3,
+      "win_rate_365d": 83.4,
       "min_365d": -58.3,
       "max_365d": 1823.4
     },
