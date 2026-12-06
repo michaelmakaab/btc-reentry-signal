@@ -1,20 +1,20 @@
 {
   "mvrv_zscore": {
-    "value": 0.2073,
-    "date": "2026-11-28",
-    "fetched_at": 1796488686.6752877,
+    "value": 0.2194,
+    "date": "2026-11-29",
+    "fetched_at": 1796575104.3748035,
     "consecutive_failures": 0
   },
   "nupl": {
-    "value": 0.1081,
-    "date": "2026-11-28",
-    "fetched_at": 1796488686.6752877,
+    "value": 0.1136,
+    "date": "2026-11-29",
+    "fetched_at": 1796575104.3748035,
     "consecutive_failures": 0
   },
   "sopr": {
-    "value": 0.9984,
-    "date": "2026-11-28",
-    "fetched_at": 1796488686.6752877,
+    "value": 0.9941,
+    "date": "2026-11-29",
+    "fetched_at": 1796575104.3748035,
     "consecutive_failures": 0
   },
   "supply_profit": {
@@ -24,9 +24,9 @@
     "consecutive_failures": 0
   },
   "reserve_risk": {
-    "value": 0.0003362502,
-    "date": "2026-12-04",
-    "fetched_at": 1796488686.6752877,
+    "value": 0.0003155326,
+    "date": "2026-12-05",
+    "fetched_at": 1796575104.3748035,
     "consecutive_failures": 0
   },
   "ssr": {
@@ -54,27 +54,27 @@
     "consecutive_failures": 17
   },
   "rhodl_ratio": {
-    "value": 854.70259,
-    "date": "2026-12-03",
-    "fetched_at": 1796401682.3821814,
+    "value": 841.44176,
+    "date": "2026-12-05",
+    "fetched_at": 1796575104.3748035,
     "consecutive_failures": 0
   },
   "nvts": {
-    "value": 67.37,
-    "date": "2026-11-27",
-    "fetched_at": 1796401682.3821814,
+    "value": 67.63,
+    "date": "2026-11-29",
+    "fetched_at": 1796575104.3748035,
     "consecutive_failures": 0
   },
   "thermocap_mult": {
-    "value": 11.0734,
-    "date": "2026-12-03",
-    "fetched_at": 1796401682.3821814,
+    "value": 8.9305,
+    "date": "2026-12-05",
+    "fetched_at": 1796575104.3748035,
     "consecutive_failures": 0
   },
   "sth_sopr": {
-    "value": 0.9916,
-    "date": "2026-11-27",
-    "fetched_at": 1796401682.3821814,
+    "value": 0.9948,
+    "date": "2026-11-29",
+    "fetched_at": 1796575104.3748035,
     "consecutive_failures": 0
   },
   "exchange_netflow": {
