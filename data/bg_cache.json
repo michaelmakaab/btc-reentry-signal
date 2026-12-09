@@ -1,50 +1,50 @@
 {
   "mvrv_zscore": {
-    "value": 0.2203,
-    "date": "2026-12-01",
-    "fetched_at": 1796759397.2546859,
+    "value": 0.2003,
+    "date": "2026-12-02",
+    "fetched_at": 1796856490.6762052,
     "consecutive_failures": 0
   },
   "nupl": {
-    "value": 0.1142,
-    "date": "2026-12-01",
-    "fetched_at": 1796759397.2546859,
+    "value": 0.105,
+    "date": "2026-12-02",
+    "fetched_at": 1796856490.6762052,
     "consecutive_failures": 0
   },
   "sopr": {
-    "value": 0.9868,
-    "date": "2026-12-01",
-    "fetched_at": 1796759397.2546859,
+    "value": 0.9862,
+    "date": "2026-12-02",
+    "fetched_at": 1796856490.6762052,
     "consecutive_failures": 0
   },
   "supply_profit": {
-    "value": 8616032.36643981,
-    "date": "2026-12-06",
-    "fetched_at": 1796677435.439935,
+    "value": 8876045.50738931,
+    "date": "2026-12-08",
+    "fetched_at": 1796856490.6762052,
     "consecutive_failures": 0
   },
   "reserve_risk": {
-    "value": 0.0003499298,
-    "date": "2026-12-07",
-    "fetched_at": 1796759397.2546859,
+    "value": 0.0003499908,
+    "date": "2026-12-08",
+    "fetched_at": 1796856490.6762052,
     "consecutive_failures": 0
   },
   "ssr": {
-    "value": 3.859032,
-    "date": "2026-12-06",
-    "fetched_at": 1796677435.439935,
+    "value": 3.965488,
+    "date": "2026-12-08",
+    "fetched_at": 1796856490.6762052,
     "consecutive_failures": 0
   },
   "realized_price": {
-    "value": 52870.7,
-    "date": "2026-11-30",
-    "fetched_at": 1796677435.439935,
+    "value": 52783.52,
+    "date": "2026-12-02",
+    "fetched_at": 1796856490.6762052,
     "consecutive_failures": 0
   },
   "lth_sopr": {
-    "value": 0.7761,
-    "date": "2026-11-30",
-    "fetched_at": 1796677435.439935,
+    "value": 0.8989,
+    "date": "2026-12-02",
+    "fetched_at": 1796856490.6762052,
     "consecutive_failures": 0
   },
   "exchange_reserve": {
