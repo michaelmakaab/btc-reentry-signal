@@ -5,6 +5,7 @@ Generates a self-contained index.html with intuitive score flow.
 """
 
 import json
+from datetime import datetime as _dt_pk
 from pathlib import Path
 from datetime import datetime
 import os
@@ -27,6 +28,7 @@ def main():
     method_btms_detail = ""
     pos_top_markers = ""
     pos_btm_markers = ""
+    pos_peak_marker = ""
     top_lo = 5; top_hi = 14; btm_lo = 70; btm_hi = 75  # defaults
     if bt_file.exists():
         _bt = json.load(open(bt_file))
@@ -70,14 +72,14 @@ def main():
     elif score_val <= 45:
         position_ctx = f"Bear market building. Stress is rising but still well below historical bottoming levels ({btm_range_str}). Previous bears spent months in this range."
         ctx_color = "#FB923C"
-    elif score_val <= 65:
+    elif score_val < btm_lo:
         position_ctx = f"Deep bear territory. Stress is widespread. Previous bottoms scored {btm_range_str}, so we&rsquo;re approaching but not yet at historical bottom levels."
         ctx_color = "#EAB308"
-    elif score_val <= 80:
+    elif score_val <= btm_hi:
         position_ctx = f"Historically, cycle bottoms have occurred in this range ({btm_range_str}). Pay close attention."
         ctx_color = "#22C55E"
     else:
-        position_ctx = f"Extreme cross-domain stress. Previous cycle bottoms scored {btm_range_str}."
+        position_ctx = f"Extreme cross-domain stress &mdash; above every previous cycle bottom ({btm_range_str})."
         ctx_color = "#22C55E"
 
     # ── Domain Cards ──
@@ -350,17 +352,23 @@ def main():
         for t in cycle_tops:
             must_include.add(t["date"])
 
-        chart_points = []
-        for i, d in enumerate(daily):
-            if i % 7 == 0 or i == len(daily) - 1 or d["date"] in must_include:
-                chart_points.append({"d": d["date"], "s": round(d["score"], 1), "p": round(d["price"], 0), "z": d["zone"]})
-        bt_chart_json = json.dumps(chart_points)
+        # Every day is plotted so short spikes aren't skipped by sampling
+        chart_points = [{"d": d["date"], "s": round(d["score"], 1), "p": round(d["price"])} for d in daily]
+        bt_chart_json = json.dumps(chart_points, separators=(",", ":"))
+
+        # Highest score since the most recent cycle top (current bear market)
+        cycle_peak = None
+        if cycle_tops:
+            since_top = [d for d in daily if d["date"] > cycle_tops[-1]["date"]]
+            if since_top:
+                cycle_peak = max(since_top, key=lambda d: d["score"])
 
         # Build signals + tops JSON for chart markers
         bt_signals_json = json.dumps({
             "signals": [{"d": s["entry_date"], "p": s["entry_price"], "s": s["entry_score"]} for s in signals],
             "accum": [{"d": s["entry_date"], "p": s["entry_price"], "s": s["entry_score"]} for s in accum_signals],
             "tops": [{"d": t["date"], "p": t["price"], "s": t["score"], "l": t["label"]} for t in cycle_tops],
+            "peak": {"d": cycle_peak["date"], "p": cycle_peak["price"], "s": round(cycle_peak["score"], 1)} if cycle_peak else None,
         })
 
         # ── Cycle Bottom Reference Data (needed before markers and cards) ──
@@ -378,6 +386,10 @@ def main():
         for t in cycle_tops:
             year = t["date"][:4]
             pos_top_markers += f'<div class="pos-marker pos-top-marker" style="left:{t["score"]}%"><div class="pos-marker-line"></div><div class="pos-tip">{year} Top<br><span class="mono">${t["price"]:,.0f}</span><br>Score {t["score"]:.1f}</div></div>\n          '
+        pos_peak_marker = ""
+        if cycle_peak:
+            _pk_dt = _dt_pk.strptime(cycle_peak["date"], "%Y-%m-%d").strftime("%b %d, %Y")
+            pos_peak_marker = f'<div class="pos-marker pos-peak-marker" style="left:{cycle_peak["score"]}%"><div class="pos-marker-line"></div><div class="pos-tip">This cycle&rsquo;s peak<br>{_pk_dt}<br><span class="mono">${cycle_peak["price"]:,.0f}</span><br>Score {cycle_peak["score"]:.1f}</div></div>'
         pos_btm_markers = ""
         for b in bottom_refs:
             year = b["label"][:4]
@@ -461,6 +473,9 @@ def main():
                     dd_pct = round((btm_day["price"] - ath_price) / ath_price * 100)
                     phases.append(("Bottom", _dt.strptime(bottom_date, "%Y-%m-%d").strftime("%b %Y"), int(btm_day["price"]), round(btm_day["score"], 1), f"{dd_pct}%"))
             else:
+                if peak_score_day:
+                    dd_pk = round((peak_score_day["price"] - ath_price) / ath_price * 100)
+                    phases.append(("Peak so far", _dt.strptime(peak_score_day["date"], "%Y-%m-%d").strftime("%b %Y"), int(peak_score_day["price"]), round(peak_score_day["score"], 1), f"{dd_pk}%"))
                 # Current cycle — use LIVE score (more complete than backtest)
                 live_price = meta.get("currentPrice") or daily[-1]["price"]
                 live_score = score_val  # from the live composite at top of file
@@ -476,12 +491,15 @@ def main():
                 is_bottom = phase == "Bottom"
                 is_top = phase == "Top"
                 is_here = phase == "You are here"
+                is_peak = phase == "Peak so far"
                 is_last = is_bottom or is_here
                 row_style = ' style="border-bottom:2px solid #1E293B"' if is_last else ""
                 if is_top:
                     phase_style = ' style="color:#EF4444;font-weight:700"'
                 elif is_bottom:
                     phase_style = ' style="color:#22C55E;font-weight:700"'
+                elif is_peak:
+                    phase_style = ' style="color:#F59E0B"'
                 elif is_here:
                     phase_style = ' style="color:#F59E0B;font-weight:700"'
                 else:
@@ -508,6 +526,7 @@ def main():
           <span class="cl-item"><span class="cl-dot" style="background:rgba(148,163,184,0.5);height:2px"></span>Cycle Score</span>
           <span class="cl-item"><span class="cl-dot" style="background:#EF4444"></span>Cycle Top</span>
           <span class="cl-item"><span class="cl-dot" style="background:#22C55E"></span>Cycle Bottom</span>
+          <span class="cl-item"><span class="cl-dot" style="background:#F59E0B;border-radius:50%"></span>This Cycle&rsquo;s Peak</span>
         </div>
       </div>
 
@@ -584,6 +603,7 @@ body{{min-height:100vh;background:#060911;color:#E2E8F0;font-family:'DM Sans',sa
 .pos-marker-line{{width:2px;height:24px;border-radius:1px;margin:0 auto}}
 .pos-top-marker .pos-marker-line{{background:#EF4444}}
 .pos-btm-marker .pos-marker-line{{background:#22C55E}}
+.pos-peak-marker .pos-marker-line{{background:#F59E0B}}
 .pos-needle{{position:absolute;top:-6px;width:16px;height:28px;z-index:3;margin-left:-8px;cursor:pointer}}
 .pos-needle-line{{width:4px;height:28px;background:#F8FAFC;border-radius:2px;margin:0 auto}}
 .pos-needle:hover .pos-tip{{display:block}}
@@ -592,6 +612,7 @@ body{{min-height:100vh;background:#060911;color:#E2E8F0;font-family:'DM Sans',sa
 .pos-marker:hover .pos-tip{{display:block}}
 .pos-top-marker:hover .pos-tip{{border-color:#EF4444}}
 .pos-btm-marker:hover .pos-tip{{border-color:#22C55E}}
+.pos-peak-marker:hover .pos-tip{{border-color:#F59E0B}}
 .pos-labels{{display:flex;justify-content:space-between;font-size:10px;color:#475569;margin-top:6px}}
 
 /* Behind the Score — collapsible */
@@ -773,6 +794,8 @@ body{{min-height:100vh;background:#060911;color:#E2E8F0;font-family:'DM Sans',sa
           {pos_top_markers}
           <!-- Historical bottom markers (dynamic from backtest) -->
           {pos_btm_markers}
+          <!-- Current cycle peak so far -->
+          {pos_peak_marker}
           <!-- You are here -->
           <div class="pos-needle" style="left:{c["score"]}%"><div class="pos-needle-line"></div><div class="pos-tip">You Are Here<br><span class="mono">${meta.get("currentPrice", 0):,.0f}</span><br>Score {c["score"]}</div></div>
         </div>
@@ -1198,6 +1221,20 @@ if(btMarkers){{
       bCtx.fillText(btm.l,x,y+18);
     }}
   }});
+}}
+
+/* Current cycle peak score (amber circle) */
+if(btMarkers&&btMarkers.peak){{
+  const pk=btMarkers.peak;
+  const idx=btData.findIndex(d=>d.d>=pk.d);
+  if(idx>=0){{
+    const x=bx(idx),y=byPrice(pk.p);
+    bCtx.beginPath();bCtx.arc(x,y,5,0,Math.PI*2);
+    bCtx.fillStyle='#F59E0B';bCtx.fill();
+    bCtx.strokeStyle='#0F172A';bCtx.lineWidth=1.5;bCtx.stroke();
+    bCtx.font='bold 9px Space Mono';bCtx.fillStyle='#F59E0B';bCtx.textAlign='right';
+    bCtx.fillText('Peak '+pk.s.toFixed(1),x-9,y+4);
+  }}
 }}
 
 /* Hover tooltip showing date, price, score, zone */

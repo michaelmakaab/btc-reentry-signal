@@ -9,7 +9,7 @@ Reads from data/history/ (populated by download-history.py).
 Outputs data/backtest_results.json with daily scores + forward returns.
 """
 
-import json, math, sys
+import bisect, json, math, sys
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from collections import defaultdict
@@ -47,6 +47,20 @@ def load_funding_rates():
     for item in data:
         daily[item["date"]].append(item["rate"])
     return {d: sum(rates)/len(rates) for d, rates in daily.items()}
+
+
+# Live scoring uses the latest available value for each indicator (BGeometrics
+# publishes ~1 week late). Mirror that here so recent days aren't scored on a
+# handful of indicators. Values older than this are treated as missing.
+FFILL_MAX_DAYS = 14
+
+def last_known(dates, date, max_days=FFILL_MAX_DAYS):
+    """Index of the latest entry in sorted `dates` on or before `date`, within max_days."""
+    i = bisect.bisect_right(dates, date) - 1
+    if i < 0:
+        return None
+    gap = (datetime.strptime(date, "%Y-%m-%d") - datetime.strptime(dates[i], "%Y-%m-%d")).days
+    return i if gap <= max_days else None
 
 
 # ─── Scoring Functions (mirror of fetch-data.py) ─────
@@ -410,6 +424,9 @@ def run_backtest():
             streak = 0
         fear_streaks[d] = streak
 
+    bg_dates = {k: sorted(v.keys()) for k, v in bg_data.items()}
+    funding_dates = sorted(funding_hist.keys())
+
     # Run backtest
     results = []
     for i, date in enumerate(test_dates):
@@ -426,26 +443,28 @@ def run_backtest():
         # Build indicators dict
         indicators = {}
         for key, data in bg_data.items():
-            if date in data:
-                indicators[key] = data[date]
+            j = last_known(bg_dates[key], date)
+            if j is not None:
+                indicators[key] = data[bg_dates[key][j]]
 
         # Hash rate window
-        hr_idx = date_to_hr_idx.get(date)
+        hr_idx = last_known(hr_dates, date)
         if hr_idx is not None and hr_idx >= 60:
             indicators["_hash_rates"] = hr_values[:hr_idx + 1]
 
         # Miner revenue window
-        mr_idx = date_to_mr_idx.get(date)
+        mr_idx = last_known(mr_dates, date)
         if mr_idx is not None and mr_idx >= 365:
             indicators["_miner_revenues"] = mr_values[:mr_idx + 1]
 
         # Fear & Greed
-        if date in fear_greed_hist:
-            indicators["fear_greed"] = fear_greed_hist[date]
-            indicators["_fear_streak"] = fear_streaks.get(date, 0)
+        j = last_known(fg_dates, date)
+        if j is not None:
+            indicators["fear_greed"] = fear_greed_hist[fg_dates[j]]
+            indicators["_fear_streak"] = fear_streaks.get(fg_dates[j], 0)
 
         # Funding rates (use 30-day average)
-        if date in funding_hist:
+        if last_known(funding_dates, date) is not None:
             # Get last 30 days of funding
             dt = datetime.strptime(date, "%Y-%m-%d")
             rates_30d = []

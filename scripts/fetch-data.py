@@ -204,6 +204,7 @@ def fetch_bgeometrics():
 
         # Handle response: could be array (from date filter) or single object
         entry = None
+        recent = []
         if isinstance(data, list) and len(data) > 0:
             # Sort by date and take the latest entry
             # Endpoints use either "d" or "theDay" for date field
@@ -211,6 +212,13 @@ def fetch_bgeometrics():
                 return item.get("d") or item.get("theDay") or ""
             data.sort(key=get_date)
             entry = data[-1]
+            # Keep every day in the response so history has no holes
+            # (BGeometrics publishes with a lag, so the latest date jumps around)
+            for item in data:
+                try:
+                    recent.append({"date": get_date(item), "value": float(item[field])})
+                except (KeyError, ValueError, TypeError):
+                    pass
         elif isinstance(data, dict) and not data.get("error"):
             entry = data
 
@@ -223,6 +231,7 @@ def fetch_bgeometrics():
                 cache[key] = {
                     "value": val,
                     "date": date_str,
+                    "recent": [p for p in recent if p["date"]],
                     "fetched_at": now,
                     "consecutive_failures": 0
                 }
@@ -1220,8 +1229,9 @@ def main():
 HIST_DIR = DATA_DIR / "history"
 
 def _append_to_history(filename, new_points):
-    """Append new data points to a historical JSON file.
-    Deduplicates by date — only appends points with dates newer than the last entry.
+    """Merge new data points into a historical JSON file.
+    Deduplicates by date — adds any point whose date isn't already present,
+    so gaps left by earlier runs get filled, not just newer dates appended.
     Returns count of new points added.
     """
     path = HIST_DIR / f"{filename}.json"
@@ -1234,14 +1244,14 @@ def _append_to_history(filename, new_points):
     if not isinstance(existing, list) or len(existing) == 0:
         return 0
 
-    # Find the latest date in existing data
-    last_date = existing[-1].get("date", "")
+    have = {x.get("date", "") for x in existing}
 
-    # Filter new points to only those after last_date
     added = 0
     for pt in new_points:
-        if pt.get("date", "") > last_date:
+        d = pt.get("date", "")
+        if d and d not in have:
             existing.append(pt)
+            have.add(d)
             added += 1
 
     if added > 0:
@@ -1285,8 +1295,8 @@ def extend_history(bg_cache, price_hist, fear_greed, funding, hash_rate, miner_r
     for cache_key, hist_file in bg_map.items():
         entry = bg_cache.get(cache_key)
         if entry and entry.get("value") is not None and entry.get("date"):
-            pt = {"date": entry["date"], "value": entry["value"]}
-            n = _append_to_history(hist_file, [pt])
+            pts = entry.get("recent") or [{"date": entry["date"], "value": entry["value"]}]
+            n = _append_to_history(hist_file, pts)
             if n > 0:
                 print(f"  +{n} {hist_file}")
                 total_added += n
