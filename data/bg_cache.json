@@ -36,7 +36,7 @@
         "value": -0.2931
       }
     ],
-    "fetched_at": 1797036740.753142,
+    "fetched_at": 1797117924.660278,
     "consecutive_failures": 0
   },
   "nupl": {
@@ -76,7 +76,7 @@
         "value": -0.2118
       }
     ],
-    "fetched_at": 1797036740.753142,
+    "fetched_at": 1797117924.660278,
     "consecutive_failures": 0
   },
   "sopr": {
@@ -116,7 +116,7 @@
         "value": 0.9343
       }
     ],
-    "fetched_at": 1797036740.753142,
+    "fetched_at": 1797117924.660278,
     "consecutive_failures": 0
   },
   "supply_profit": {
@@ -126,8 +126,8 @@
     "consecutive_failures": 0
   },
   "reserve_risk": {
-    "value": 0.0003459333,
-    "date": "2026-12-10",
+    "value": 0.000345119,
+    "date": "2026-12-11",
     "recent": [
       {
         "date": "2026-11-28",
@@ -180,9 +180,13 @@
       {
         "date": "2026-12-10",
         "value": 0.0003459333
+      },
+      {
+        "date": "2026-12-11",
+        "value": 0.000345119
       }
     ],
-    "fetched_at": 1797036740.753142,
+    "fetched_at": 1797117924.660278,
     "consecutive_failures": 0
   },
   "ssr": {
@@ -332,13 +336,9 @@
     "consecutive_failures": 17
   },
   "rhodl_ratio": {
-    "value": 898.8769066667,
-    "date": "2026-12-09",
+    "value": 948.2277633333,
+    "date": "2026-12-11",
     "recent": [
-      {
-        "date": "2026-11-27",
-        "value": 936.5333
-      },
       {
         "date": "2026-11-28",
         "value": 924.24898
@@ -386,19 +386,23 @@
       {
         "date": "2026-12-09",
         "value": 898.8769066667
+      },
+      {
+        "date": "2026-12-10",
+        "value": 921.6376233333
+      },
+      {
+        "date": "2026-12-11",
+        "value": 948.2277633333
       }
     ],
-    "fetched_at": 1796949948.5840342,
+    "fetched_at": 1797117924.660278,
     "consecutive_failures": 0
   },
   "nvts": {
-    "value": 50.27,
-    "date": "2026-12-04",
+    "value": 46.47,
+    "date": "2026-12-05",
     "recent": [
-      {
-        "date": "2026-11-27",
-        "value": 67.37
-      },
       {
         "date": "2026-11-28",
         "value": 66.71
@@ -426,19 +430,19 @@
       {
         "date": "2026-12-04",
         "value": 50.27
+      },
+      {
+        "date": "2026-12-05",
+        "value": 46.47
       }
     ],
-    "fetched_at": 1796949948.5840342,
+    "fetched_at": 1797117924.660278,
     "consecutive_failures": 0
   },
   "thermocap_mult": {
-    "value": 10.5084,
-    "date": "2026-12-09",
+    "value": 9.786,
+    "date": "2026-12-11",
     "recent": [
-      {
-        "date": "2026-11-27",
-        "value": 12.526
-      },
       {
         "date": "2026-11-28",
         "value": 12.389
@@ -486,19 +490,23 @@
       {
         "date": "2026-12-09",
         "value": 10.5084
+      },
+      {
+        "date": "2026-12-10",
+        "value": 9.805
+      },
+      {
+        "date": "2026-12-11",
+        "value": 9.786
       }
     ],
-    "fetched_at": 1796949948.5840342,
+    "fetched_at": 1797117924.660278,
     "consecutive_failures": 0
   },
   "sth_sopr": {
-    "value": 0.9682,
-    "date": "2026-12-04",
+    "value": 0.9422,
+    "date": "2026-12-05",
     "recent": [
-      {
-        "date": "2026-11-27",
-        "value": 0.9916
-      },
       {
         "date": "2026-11-28",
         "value": 0.9942
@@ -526,9 +534,13 @@
       {
         "date": "2026-12-04",
         "value": 0.9682
+      },
+      {
+        "date": "2026-12-05",
+        "value": 0.9422
       }
     ],
-    "fetched_at": 1796949948.5840342,
+    "fetched_at": 1797117924.660278,
     "consecutive_failures": 0
   },
   "exchange_netflow": {
