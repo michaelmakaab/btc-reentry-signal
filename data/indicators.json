@@ -1,6 +1,6 @@
 {
   "mvrvZScore": {
-    "value": -0.2931,
+    "value": -0.1755,
     "live": true,
     "thresholds": {
       "deepBottom": -1.0,
@@ -11,7 +11,7 @@
     "desc": "Below 0 = undervalued. Below -1 = deep bottom zone"
   },
   "nupl": {
-    "value": -0.2118,
+    "value": -0.1172,
     "zone": "Capitulation",
     "live": true,
     "thresholds": {
@@ -23,15 +23,15 @@
     "desc": "Below 0 = network at unrealized loss = capitulation"
   },
   "realizedPrice": {
-    "value": 51876.0,
-    "ratio": 0.9159,
-    "percentAbove": -8.4,
+    "value": 51820.0,
+    "ratio": 0.9226,
+    "percentAbove": -7.7,
     "live": true,
     "desc": "Price below realized price = market at aggregate loss = bottom zone"
   },
   "supplyInProfit": {
-    "value": 42.6,
-    "absolute": 8428281.0,
+    "value": 46.0,
+    "absolute": 9115609.0,
     "live": true,
     "thresholds": {
       "deepBottom": 45,
@@ -41,7 +41,7 @@
     "desc": "Below 50% = more supply at loss than profit = cycle bottom signal"
   },
   "reserveRisk": {
-    "value": 0.000345119,
+    "value": 0.0003501145,
     "live": true,
     "thresholds": {
       "greenZone": 0.002,
@@ -51,7 +51,7 @@
     "desc": "Below 0.002 = high conviction, low risk = ideal accumulation"
   },
   "ssr": {
-    "value": 3.92,
+    "value": 3.96,
     "live": true,
     "thresholds": {
       "highBuyingPower": 5,
@@ -94,7 +94,7 @@
     "desc": "Below 0.5 = miner capitulation = accumulation zone"
   },
   "mayerMultiple": {
-    "value": 0.6748,
+    "value": 0.679,
     "sma200d": 70410.0,
     "live": true,
     "thresholds": {
@@ -106,9 +106,9 @@
     "desc": "Price / 200-day MA. Below 0.8 = oversold"
   },
   "wma200": {
-    "value": 68687.0,
-    "ratio": 0.6918,
-    "percentAbove": -30.8,
+    "value": 68566.0,
+    "ratio": 0.6973,
+    "percentAbove": -30.3,
     "live": true,
     "desc": "Historic cycle floor. Price at or below = major buy zone"
   },
@@ -120,52 +120,52 @@
     "desc": "150d EMA below 471d SMA x 0.475 = cycle bottom"
   },
   "cycleTiming": {
-    "daysSinceATH": 431,
+    "daysSinceATH": 432,
     "avgDaysToBottom": 383,
     "cycleProgress": 1.0,
     "estimatedBottom": "2026-10-25",
-    "drawdownPct": -61.9,
+    "drawdownPct": -61.7,
     "athPrice": 124776.68,
     "live": true,
-    "desc": "Day 431 of ~383. Est. bottom: Oct 2026"
+    "desc": "Day 432 of ~383. Est. bottom: Oct 2026"
   },
   "rainbowChart": {
     "currentBand": "BUY!",
     "bands": {
-      "Fire Sale": 25381,
-      "BUY!": 41244,
-      "Accumulate": 65039,
-      "Still Cheap": 99144,
-      "HODL!": 146733,
-      "Is this a bubble?": 218117,
-      "FOMO intensifies": 317261,
-      "Sell. Seriously.": 460029,
-      "Max Bubble": 674181
+      "Fire Sale": 25403,
+      "BUY!": 41280,
+      "Accumulate": 65096,
+      "Still Cheap": 99232,
+      "HODL!": 146863,
+      "Is this a bubble?": 218310,
+      "FOMO intensifies": 317541,
+      "Sell. Seriously.": 460435,
+      "Max Bubble": 674776
     },
     "live": true,
     "desc": "Logarithmic regression bands. Lower = deeper value"
   },
   "sopr": {
-    "value": 0.9343,
+    "value": 0.981,
     "live": true,
     "desc": "Below 1.0 = sellers at a loss = capitulation"
   },
   "lthSopr": {
-    "value": 0.7837,
+    "value": 0.9671,
     "live": true,
     "desc": "Long-term holders selling at loss = extreme capitulation"
   },
   "fearGreed": {
     "current": 7,
     "label": "Extreme Fear",
-    "avg30d": 10.5,
-    "extremeFearDays": 30,
+    "avg30d": 10.0,
+    "extremeFearDays": 31,
     "live": true,
     "desc": "Sustained extreme fear (< 25) = contrarian buy"
   },
   "fundingRates": {
-    "current": -2.5e-05,
-    "avg10d": -2.5e-05,
+    "current": -2.7e-05,
+    "avg10d": -2.7e-05,
     "negativePeriods": 1,
     "live": true,
     "desc": "Negative = shorts paying longs = bearish positioning"
@@ -176,31 +176,31 @@
     "desc": "Network Value to Transactions. Low = undervalued network"
   },
   "exchangeReserves": {
-    "value": 2388469.0,
+    "value": 2475915.0,
     "live": true,
     "source": "Coin Metrics",
     "desc": "Coins on exchanges. Declining = accumulation (bullish)"
   },
   "exchangeNetflow": {
-    "value": -187207.53,
+    "value": 87273.66,
     "live": true,
     "source": "Coin Metrics",
     "desc": "Negative = outflows = coins leaving exchanges = accumulation"
   },
   "openInterest": {
-    "value": 32409.0,
+    "value": 32038.0,
     "changePct30d": null,
     "live": true,
     "source": "Binance",
     "desc": "Total derivatives positions. Large decline = leverage reset = healthier market"
   },
   "_halving": {
-    "blockHeight": 979884,
+    "blockHeight": 980050,
     "nextBlock": 1050000,
-    "blocksLeft": 70116,
-    "estDays": 487,
+    "blocksLeft": 69950,
+    "estDays": 486,
     "estDate": "2028-04-12",
-    "progress": 0.6661,
+    "progress": 0.6669,
     "reward": 3.125,
     "nextReward": 1.5625
   },
@@ -784,7 +784,7 @@
       ]
     ],
     "athDate": "2025-10-07",
-    "daysSinceATH": 431,
+    "daysSinceATH": 432,
     "cycles": {
       "2013": {
         "label": "2013-15",
@@ -1061,13 +1061,13 @@
     }
   },
   "_meta": {
-    "computedAt": "2026-12-12T23:25:50.534692+00:00",
-    "currentPrice": 47515.0,
+    "computedAt": "2026-12-13T23:15:20.180948+00:00",
+    "currentPrice": 47811.0,
     "currentDate": "2026-12-09",
     "priceSource": "CoinGecko",
     "priceSources": {
-      "CoinGecko": 47515.0,
-      "OKX": 47534.6
+      "CoinGecko": 47811.0,
+      "OKX": 47794.3
     }
   },
   "_priceHistory": [
@@ -1793,13 +1793,13 @@
     }
   ],
   "_composite": {
-    "score": 75.2,
-    "zone": "STRONG_BUY",
-    "zoneLabel": "STRONG BUY",
-    "zoneColor": "#22C55E",
+    "score": 68.1,
+    "zone": "ACCUMULATE",
+    "zoneLabel": "HIGH STRESS",
+    "zoneColor": "#EAB308",
     "domains": {
       "onChain": {
-        "score": 8.3,
+        "score": 7.9,
         "weight": 0.3,
         "items": [
           {
@@ -1809,7 +1809,7 @@
           },
           {
             "name": "NUPL",
-            "score": 10,
+            "score": 8,
             "weight": 2
           },
           {
@@ -1819,7 +1819,7 @@
           },
           {
             "name": "Supply in Profit",
-            "score": 10,
+            "score": 9,
             "weight": 2
           },
           {
@@ -1840,7 +1840,7 @@
         ],
         "label": "On-Chain Valuation",
         "effectiveWeight": 0.3,
-        "contribution": 24.9
+        "contribution": 23.7
       },
       "miner": {
         "score": 6.1,
@@ -1896,17 +1896,17 @@
         "contribution": 13.4
       },
       "sentiment": {
-        "score": 8.6,
+        "score": 7.1,
         "weight": 0.15,
         "items": [
           {
             "name": "SOPR",
-            "score": 8,
+            "score": 5,
             "weight": 2
           },
           {
             "name": "LTH-SOPR",
-            "score": 10,
+            "score": 7,
             "weight": 1.5
           },
           {
@@ -1927,15 +1927,15 @@
         ],
         "label": "Sentiment & Positioning",
         "effectiveWeight": 0.15,
-        "contribution": 12.9
+        "contribution": 10.6
       },
       "exchange": {
-        "score": 7.0,
+        "score": 3.4,
         "weight": 0.1,
         "items": [
           {
             "name": "Exchange Netflow",
-            "score": 8,
+            "score": 0,
             "weight": 2
           },
           {
@@ -1951,7 +1951,7 @@
         ],
         "label": "Exchange & Liquidity",
         "effectiveWeight": 0.1,
-        "contribution": 7.0
+        "contribution": 3.4
       },
       "cycle": {
         "score": 7.9,
