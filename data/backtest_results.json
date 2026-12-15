@@ -3,7 +3,7 @@
     "start_date": "2017-01-01",
     "end_date": "2026-12-09",
     "total_days": 3630,
-    "computed_at": "2026-12-13T23:15:25.626044+00:00"
+    "computed_at": "2026-12-15T04:07:58.685763+00:00"
   },
   "daily": [
     {
@@ -134206,7 +134206,7 @@
       "return_365d": null
     },
     {
-      "score": 71.7,
+      "score": 72.0,
       "zone": "ACCUMULATE",
       "domains": {
         "onChain": {
@@ -134222,7 +134222,7 @@
           "count": 5
         },
         "sentiment": {
-          "score": 6.4,
+          "score": 6.6,
           "count": 5
         },
         "exchange": {
@@ -134243,7 +134243,7 @@
       "return_365d": null
     },
     {
-      "score": 67.0,
+      "score": 68.2,
       "zone": "ACCUMULATE",
       "domains": {
         "onChain": {
@@ -134259,7 +134259,7 @@
           "count": 5
         },
         "sentiment": {
-          "score": 6.4,
+          "score": 7.2,
           "count": 5
         },
         "exchange": {
@@ -134280,7 +134280,7 @@
       "return_365d": null
     },
     {
-      "score": 71.7,
+      "score": 72.8,
       "zone": "ACCUMULATE",
       "domains": {
         "onChain": {
@@ -134296,7 +134296,7 @@
           "count": 5
         },
         "sentiment": {
-          "score": 6.4,
+          "score": 7.2,
           "count": 5
         },
         "exchange": {
